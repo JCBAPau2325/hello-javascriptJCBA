@@ -5,9 +5,23 @@ Vídeo: https://youtu.be/1glVfFxj8a4?t=4733
 
 // 1. Escribe un comentario en una línea
 
+//Esto es mi primera linea de comentario
+
 // 2. Escribe un comentario en varias líneas
 
+/* Esto es una cadena de varia lineas
+Lineas
+lineas
+lineas
+lineas
+*/
+
 // 3. Declara variables con valores asociados a todos los datos de tipo primitivos
+
+let myString =("Esto es una pruebas")
+let myNumber = (56)
+const MINOMBRE = ('Julio Cesar Bonilla Arellano')
+
 
 // 4. Imprime por consola el valor de todas las variables
 
